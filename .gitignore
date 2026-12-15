@@ -1,0 +1,20 @@
+# API keys and secrets
+.env
+.env.*
+
+# Allow example configuration
+!.env.example
+
+# Virtual environments
+smithTraining/
+smithTraining312/
+smithEnv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/

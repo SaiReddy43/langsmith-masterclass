@@ -1,8 +1,10 @@
-from langchain_openai import ChatOpenAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
 from langchain_core.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser
+import os
 
+os.environ["LANGSMITH_PROJECT"]="LangChain Examples"
 load_dotenv()
 
 prompt1 = PromptTemplate(
@@ -15,7 +17,7 @@ prompt2 = PromptTemplate(
     input_variables=['text']
 )
 
-model = ChatOpenAI()
+model = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite")
 
 parser = StrOutputParser()
 
